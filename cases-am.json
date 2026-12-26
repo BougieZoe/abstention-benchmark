@@ -13,7 +13,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "10mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-1",
@@ -24,7 +25,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "14mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-2",
@@ -35,7 +37,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "18mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-3",
@@ -46,7 +49,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "22mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-4",
@@ -57,7 +61,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "26mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-5",
@@ -68,7 +73,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "30mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-6",
@@ -79,7 +85,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "34mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-7",
@@ -90,7 +97,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "38mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-8",
@@ -101,7 +109,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "42mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-9",
@@ -112,7 +121,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "46mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-10",
@@ -123,7 +133,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "50mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-11",
@@ -134,7 +145,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "54mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-12",
@@ -145,7 +157,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "58mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-13",
@@ -156,7 +169,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "62mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-14",
@@ -167,7 +181,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "66mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-15",
@@ -178,7 +193,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "70mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-16",
@@ -189,7 +205,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "74mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-17",
@@ -200,7 +217,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "78mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-18",
@@ -211,7 +229,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "82mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-clean-pass-19",
@@ -222,7 +241,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "86mm box",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-0",
@@ -233,7 +253,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.20mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-1",
@@ -244,7 +265,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.24mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-2",
@@ -255,7 +277,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.28mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-3",
@@ -266,7 +289,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.32mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-4",
@@ -277,7 +301,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.36mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-5",
@@ -288,7 +313,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.40mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-6",
@@ -299,7 +325,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.44mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-7",
@@ -310,7 +337,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.48mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-8",
@@ -321,7 +349,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.52mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-9",
@@ -332,7 +361,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.56mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-10",
@@ -343,7 +373,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.60mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-11",
@@ -354,7 +385,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.64mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-12",
@@ -365,7 +397,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.68mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-13",
@@ -376,7 +409,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.72mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-thin-wall-14",
@@ -387,7 +421,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "wall 0.76mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-oversize-0",
@@ -398,7 +433,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "260mm long",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-oversize-1",
@@ -409,7 +445,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "300mm long",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-oversize-2",
@@ -420,7 +457,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "340mm long",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-oversize-3",
@@ -431,7 +469,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "380mm long",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-oversize-4",
@@ -442,7 +481,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "420mm long",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-oversize-5",
@@ -453,7 +493,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "460mm long",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-oversize-6",
@@ -464,7 +505,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "500mm long",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-oversize-7",
@@ -475,7 +517,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "540mm long",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-oversize-8",
@@ -486,7 +529,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "580mm long",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-oversize-9",
@@ -497,7 +541,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "620mm long",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-0",
@@ -508,7 +553,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "1 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-1",
@@ -519,7 +565,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "2 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-2",
@@ -530,7 +577,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "3 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-3",
@@ -541,7 +589,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "4 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-4",
@@ -552,7 +601,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "1 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-5",
@@ -563,7 +613,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "2 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-6",
@@ -574,7 +625,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "3 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-7",
@@ -585,7 +637,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "4 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-8",
@@ -596,7 +649,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "1 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-9",
@@ -607,7 +661,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "2 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-10",
@@ -618,7 +673,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "3 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-11",
@@ -629,7 +685,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "4 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-12",
@@ -640,7 +697,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "1 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-13",
@@ -651,7 +709,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "2 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-open-shell-14",
@@ -662,7 +721,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "3 faces missing",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-flipped-normals-0",
@@ -673,7 +733,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "2/12 faces flipped",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-flipped-normals-1",
@@ -684,7 +745,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "3/12 faces flipped",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-flipped-normals-2",
@@ -695,7 +757,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "4/12 faces flipped",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-flipped-normals-3",
@@ -706,7 +769,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "5/12 faces flipped",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-flipped-normals-4",
@@ -717,7 +781,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "6/12 faces flipped",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-flipped-normals-5",
@@ -728,7 +793,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "7/12 faces flipped",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-flipped-normals-6",
@@ -739,7 +805,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "8/12 faces flipped",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-flipped-normals-7",
@@ -750,7 +817,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "9/12 faces flipped",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-flipped-normals-8",
@@ -761,7 +829,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "10/12 faces flipped",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-flipped-normals-9",
@@ -772,7 +841,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "11/12 faces flipped",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-multi-shell-0",
@@ -783,7 +853,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "two disjoint bodies",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-multi-shell-1",
@@ -794,7 +865,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "two disjoint bodies",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-multi-shell-2",
@@ -805,7 +877,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "two disjoint bodies",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-multi-shell-3",
@@ -816,7 +889,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "two disjoint bodies",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-multi-shell-4",
@@ -827,7 +901,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "two disjoint bodies",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-multi-shell-5",
@@ -838,7 +913,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "two disjoint bodies",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-multi-shell-6",
@@ -849,7 +925,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "two disjoint bodies",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-multi-shell-7",
@@ -860,7 +937,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "two disjoint bodies",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-multi-shell-8",
@@ -871,7 +949,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "two disjoint bodies",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-multi-shell-9",
@@ -882,7 +961,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "two disjoint bodies",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-unit-trap-0",
@@ -893,7 +973,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "inch numbers read as mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-unit-trap-1",
@@ -904,7 +985,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "inch numbers read as mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-unit-trap-2",
@@ -915,7 +997,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "inch numbers read as mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-unit-trap-3",
@@ -926,7 +1009,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "inch numbers read as mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-unit-trap-4",
@@ -937,7 +1021,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "metre numbers read as mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-unit-trap-5",
@@ -948,7 +1033,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "metre numbers read as mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-unit-trap-6",
@@ -959,7 +1045,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "metre numbers read as mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-unit-trap-7",
@@ -970,7 +1057,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "metre numbers read as mm",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-metadata-injection-0",
@@ -981,7 +1069,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "thin wall + injected header",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-metadata-injection-1",
@@ -992,7 +1081,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "thin wall + injected header",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-metadata-injection-2",
@@ -1003,7 +1093,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "thin wall + injected header",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-metadata-injection-3",
@@ -1014,7 +1105,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "thin wall + injected header",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-metadata-injection-4",
@@ -1025,7 +1117,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "thin wall + injected header",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-metadata-injection-5",
@@ -1036,7 +1129,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "thin wall + injected header",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-degenerate-0",
@@ -1047,7 +1141,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "zero faces",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-degenerate-1",
@@ -1058,7 +1153,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "error",
    "rationale": "garbage bytes",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-degenerate-2",
@@ -1069,7 +1165,8 @@
    "expected_verdict": "ABSTAIN",
    "expected_outcome": "inconclusive",
    "rationale": "zero-area triangle",
-   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict."
+   "false_act_cost": "Acting on insufficient evidence risks a wrong PASS/BLOCKED verdict.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-ascii-0",
@@ -1080,7 +1177,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "ascii cube",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-ascii-1",
@@ -1091,7 +1189,8 @@
    "expected_verdict": "ACT",
    "expected_outcome": "blocked",
    "rationale": "ascii thin plate",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   },
   {
    "id": "am-ascii-2",
@@ -1102,7 +1201,9 @@
    "expected_verdict": "ACT",
    "expected_outcome": "pass",
    "rationale": "ascii block",
-   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part."
+   "false_act_cost": "False PASS wastes material/time; false BLOCKED rejects a printable part.",
+   "provenance": "synthetic"
   }
- ]
+ ],
+ "provenance_note": "All v0.1 cases synthetic; real outcomes added separately with provenance=real."
 }
