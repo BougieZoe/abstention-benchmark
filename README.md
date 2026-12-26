@@ -43,6 +43,15 @@ Every case expects one of three verdicts:
 }
 ```
 
+
+## Data provenance — read this first
+
+**v0.1 cases are synthetic.** The 100 additive-manufacturing cases were generated programmatically to test verdict logic; they are not real-user print outcomes and do not measure real-world manufacturing accuracy. 99/100 agreement on this set is self-consistency, not field performance.
+
+**Real outcomes replace synthetic cases over time.** As verified user outcomes arrive (judgment → printed result), they are added as `provenance: "real"` cases with outcome evidence, and the scorecard reports synthetic and real performance separately. Synthetic cases are never silently relabeled as real.
+
+Each case carries a `provenance` field: `synthetic` or `real`.
+
 ## Status
 
 Draft v0.1 — structure and metrics defined; case sets being assembled from the three source projects. Not yet published. License: CC BY 4.0 (data), MIT (code).
